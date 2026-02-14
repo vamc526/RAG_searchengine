@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Multimodal RAG Search Engine
 
 A powerful Retrieval-Augmented Generation (RAG) system that supports multiple file types and provides low-latency semantic search capabilities.
@@ -140,3 +141,6 @@ Some features require system-level dependencies:
 - **PyPDF2**: PDF text extraction
 - **MoviePy**: Video processing
 - **Librosa**: Audio processing
+=======
+# RAG_searchengine
+>>>>>>> 84fb6da85ffbc8326a4875517fd9c12e4f94a538
